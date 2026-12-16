@@ -306,12 +306,11 @@ def alta_limpieza(datos):
         print("Turno no valido.")
         turno = input("Turno (Mañana o Tarde): ").capitalize()
     # Pregunto por la zona donde deseea ser asignado
-    zona = input("Zona (Planta Baja, Planta 1 o Planta 2): ").capitalize()
+    zona = input("Zona (Planta Baja, Planta 1 o Planta 2): ")
     while zona not in ["Planta Baja", "Planta 1", "Planta 2"]:
         print("Planta no valida.")
         zona = input("Zona (Planta Baja, Planta 1 o Planta 2): ").capitalize()
-        
-    # Una vez hecho esto, creo un diccionario con los datos del profesor nuevo, y lo añado a profesores
+    # Una vez hecho esto, creo un diccionario con los datos del profesor nuevo, y lo añado a profesores.
     nuevo_limpiador = {
         "id_persona": id_persona,
         "nombre": nombre,
@@ -420,6 +419,6 @@ while opcion != 15:
 
             print("Datos guardados correctamente.")
             print("Saliendo del programa...")
-
+            
         case _:
             print("Opción no válida o todavía no disponible.")
